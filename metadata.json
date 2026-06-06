@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Bot Builder",
+  "description": "Daxshatli va tezkor Telegram bot yaratuvchi ilova - botlar statistikasi, tugmalar, majburiy obuna va AI bot generatori hammasi bittada!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
